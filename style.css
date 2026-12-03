@@ -52,35 +52,27 @@ p.compare {
     }
 }
 
-
-body {
-    background-color: #f4f4f4;
-    color: #222;
-    transition: 0.3s;
-}
-
-body.dark-mode {
+.dark-mode {
     background-color: #121212;
     color: white;
 }
 
-body.dark-mode section {
-    background-color: #252525;
-    color: white;
-}
-
-#themeButton {
-    padding: 12px 20px;
-    margin-bottom: 20px;
-    cursor: pointer;
-    border-radius: 8px;
-    border: none;
+.dark-mode button {
     background-color: #333;
     color: white;
+    border: 1px solid white;
+}
+
+.about-button {
+    background-color: blue;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
     font-size: 16px;
 }
 
-body.dark-mode #themeButton {
-    background-color: white;
-    color: black;
+.about-button:hover {
+    background-color: darkblue;
 }
